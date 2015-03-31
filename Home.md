@@ -1,1 +1,1 @@
-Welcome to the nordic-microalgae wiki!
+Welcome to the nordicmicroalgae wiki!
